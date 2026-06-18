@@ -1,0 +1,4 @@
+git remote add origin REMOTE-URL =  cambiando REMOTE-URL por la URL de tu repositorio (sincronizar con github)
+git remote -v = comprueba si el origen es correcto
+
+git push
